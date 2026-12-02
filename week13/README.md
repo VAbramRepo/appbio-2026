@@ -86,8 +86,7 @@ Thus, we detected only 66 out of 138 easily detectable genes.
 
 I used the prompt 
 
-```I have three files. In each, one row equals one gene. The simulated_count file contains a column which says whether a gene has changed or not. The edger.csv file contains a column called FDR. I want code that finds: True positives - genes that were changed and have an FDR < 0.05, False positives - genes that were unchangedyet haveFDR < 0.05, True negatives - genes that were unchangedand haveFDR >= 0.05, False negatives - genes that were changedyet haveFDR >= 0.05`" to determine how many of the 66 genes were *actually* upregulated in the original dataset. 
-```
+>I have three files. In each, one row equals one gene. The simulated_count file contains a column which says whether a gene has changed or not. The edger.csv file contains a column called FDR. I want code that finds: True positives - genes that were changed and have an FDR < 0.05, False positives - genes that were unchangedyet haveFDR < 0.05, True negatives - genes that were unchangedand haveFDR >= 0.05, False negatives - genes that were changedyet haveFDR >= 0.05`" to determine how many of the 66 genes were *actually* upregulated in the original dataset. 
 
 Because it did not initally do this, I added the prompt 
 "I want the script output to include the summary of each classification: TP, FP, TN, FN"
