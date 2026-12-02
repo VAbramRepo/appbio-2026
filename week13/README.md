@@ -114,26 +114,35 @@ GENE-5707       0.03089
 ```
 In the original simulated_counts.csv, these were all assorted correctly, so the script seems to be working. 
 
-For gene-9308, samples A have values of 186, 367, and 74. 
-Samples B have 7, 0, and 0. 
+For gene-9308, samples A have values of 
+186, 367, and 74. 
+Samples B have 
+7, 0, and 0. 
 
 Given the fact that this gene is supposed to be unchanged, such low values are surprising. 
 I can see how they would be marked as false positives. 
-Similarly, GENE-4481 has values: 68  139	48	
-Sample B has values: 11	10	16
+Similarly, GENE-4481 Samples A have values:
+68  139	48	
+Sample B has values: 
+11	10	16
 
 
-Finally, GENE-5707 has values: In Sample A: 98	72	110
-In Sample B:	250	173	240
+Finally, GENE-5707 has values: 
+In Sample A:
+98	72	110
+In Sample B:	
+250	173	240
 
-This one is slightly less obvious, but I could see that it could think Sample B would be elevated. 
+This one is slightly less obvious, but the samples in B do seem to be slightly more elevated. 
 
 
-An upregulated gene was GENE-5328. This had samples A: 214	205	202
-B:	1283	967	443
+An upregulated gene was GENE-5328. 
+This had samples A:
+214	205	202
+B:
+1283	967	443
 
-Similarly, this spread makes sense--most of the genes are 800 or so higher. 
-
+Similarly, this an accurate call on this makes sense. There is a difference of about 800 per each replicate. 
 
 
 ## DEseq2 Analysis
@@ -174,7 +183,7 @@ GENE-3320       0.02308
 This includes the 3 genes from edgeR. 
 
 
-## Comparing Callers
+## Comparing DEQ Callers
 
 There are a couple different formulas you could use to assess accuracy. 
 
