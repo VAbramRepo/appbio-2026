@@ -3,7 +3,7 @@ DESIGN=design.csv
 COUNTS=counts.csv
 
 #------------------------------------------------------------
-all: 
+all: download pca pca_vst heatmap
 
 
 download:
